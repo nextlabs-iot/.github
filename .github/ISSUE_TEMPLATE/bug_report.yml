@@ -1,0 +1,37 @@
+name: Bug report
+description: Something does not work as the README says.
+labels: [bug]
+body:
+  - type: input
+    id: library
+    attributes:
+      label: Library and version
+      placeholder: NextIoT for Arduino 0.6.1
+    validations:
+      required: true
+  - type: input
+    id: platform
+    attributes:
+      label: Board and platform
+      description: The board, and its board package, ESP-IDF, Python or MicroPython version.
+      placeholder: ESP32-C3, esp32 by Espressif 3.3.10
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: What you did, what you expected, what happened instead.
+    validations:
+      required: true
+  - type: textarea
+    id: log
+    attributes:
+      label: Output
+      description: The Serial Monitor or console output. Remove device secrets and passwords.
+      render: text
+  - type: textarea
+    id: code
+    attributes:
+      label: Smallest code that shows it
+      render: cpp
